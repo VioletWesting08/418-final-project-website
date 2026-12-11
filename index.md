@@ -17,7 +17,7 @@ We will implement and benchmark chunked recirculation on NVIDIA GPUs using PyTor
 
 - [Project Proposal](proposal.html)
 - [Milestone Report](milestone.html)
-- Final Report (Coming December 10)
+- [Final Report](final_report.html)
 
 ## Project Timeline
 
